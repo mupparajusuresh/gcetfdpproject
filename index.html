@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Academic and professional faculty profile featuring education, skills, published books, research papers, certificates, subjects taught, and contact details." />
+  <title>Faculty Profile | Dr. A. Sharma</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Profile Home">
+        <span class="brand-avatar" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">Dr. A. Sharma</span>
+          <span class="brand-role">Professor &amp; Researcher</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#book-published">Book Published</a></li>
+          <li><a class="nav-link" href="#research-paper">Research Paper</a></li>
+          <li><a class="nav-link" href="#certificate">Certificate</a></li>
+          <li><a class="nav-link" href="#subject-taught">Subject Taught</a></li>
+          <li><a class="nav-link nav-cta" href="#contact-us">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section class="section hero-section" id="home" tabindex="-1">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Academic &amp; Research Portfolio
+          </div>
+          <h1 class="hero-title">Dr. A. Sharma</h1>
+          <p class="hero-subtitle">
+            Faculty, Department of Computer Science &amp; Engineering
+          </p>
+          <p class="hero-bio">
+            Educator and researcher at Geethanjali College of Engineering and Technology (UGC
+            Autonomous), Cheeryal, Telangana, specializing in Artificial Intelligence, Search &amp;
+            Knowledge Representation, Probabilistic Reasoning, and Machine Learning. Dedicated to
+            outcome-based B.Tech CSE (AR22) instruction, mentoring, and scholarly research.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#research-paper" class="btn btn-primary">Explore Research</a>
+            <a href="#contact-us" class="btn btn-secondary">Contact Us</a>
+            <button type="button" class="btn btn-ghost" id="printProfileBtn">
+              Print / Save PDF
+            </button>
+          </div>
+
+          <dl class="hero-stats" aria-label="Profile Highlights">
+            <div class="stat-card">
+              <dt>Experience</dt>
+              <dd>10+ Years</dd>
+            </div>
+            <div class="stat-card">
+              <dt>Books Published</dt>
+              <dd>3</dd>
+            </div>
+            <div class="stat-card">
+              <dt>Research Papers</dt>
+              <dd>18+</dd>
+            </div>
+            <div class="stat-card">
+              <dt>Certificates</dt>
+              <dd>12+</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-profile-card" aria-label="Profile Summary">
+          <div class="profile-photo-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="avatar-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="58" fill="#F3E8FF" stroke="#DDD6FE" stroke-width="2" />
+              <circle cx="60" cy="46" r="20" fill="#C4B5FD" />
+              <path d="M24 100C28 80 42 72 60 72C78 72 92 80 96 100" fill="#A78BFA" />
+            </svg>
+          </div>
+          <h2 class="profile-card-name">Dr. A. Sharma</h2>
+          <p class="profile-card-dept">Ph.D. (CSE) • M.Tech • B.Tech</p>
+          <ul class="profile-meta-list">
+            <li>
+              <span class="meta-label">Institution:</span>
+              <span>Geethanjali College of Engineering and Technology (UGC Autonomous)</span>
+            </li>
+            <li>
+              <span class="meta-label">Department:</span>
+              <span>Computer Science and Engineering (B.Tech CSE • AR22)</span>
+            </li>
+            <li>
+              <span class="meta-label">Location:</span>
+              <span>Cheeryal (V), Keesara (M), Medchal Dist., Telangana-501301</span>
+            </li>
+            <li>
+              <span class="meta-label">Email:</span>
+              <a href="mailto:cse.faculty@gcet.edu.in">cse.faculty@gcet.edu.in</a>
+            </li>
+          </ul>
+          <div class="profile-note" role="note">
+            <strong>PDF Data Integrated:</strong> Institution, CSE department, and
+            <code>20CS31003 - Artificial Intelligence</code> (AR22) syllabus details are loaded from
+            your attached PDF. Personal CV items can be customized anytime.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-desc">
+            Degrees, specializations, and academic milestones that built my teaching and research
+            foundation.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="card-top-row">
+                <span class="pill pill-accent">2016 – 2020</span>
+                <span class="card-meta">Doctoral Degree</span>
+              </div>
+              <h3 class="card-title">Ph.D. in Computer Science &amp; Engineering</h3>
+              <p class="card-subtitle">National Institute of Technology</p>
+              <p class="card-text">
+                Dissertation on <em>"Scalable Ensemble Learning Models for Real-Time Anomaly
+                  Detection in Distributed Sensor Networks."</em>
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="card-top-row">
+                <span class="pill pill-accent">2012 – 2014</span>
+                <span class="card-meta">First Class with Distinction</span>
+              </div>
+              <h3 class="card-title">M.Tech in Artificial Intelligence &amp; Data Science</h3>
+              <p class="card-subtitle">State University of Engineering &amp; Technology</p>
+              <p class="card-text">
+                Focused on Machine Learning, Pattern Recognition, Natural Language Processing, and
+                Advanced Algorithms.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="card-top-row">
+                <span class="pill pill-accent">2008 – 2012</span>
+                <span class="card-meta">CGPA: 8.9 / 10</span>
+              </div>
+              <h3 class="card-title">B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="card-subtitle">College of Engineering &amp; Technology</p>
+              <p class="card-text">
+                Core foundations in Data Structures, Operating Systems, Database Management, and
+                Computer Networks.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Core Competencies</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-desc">
+            Technical, research, and pedagogical competencies across software engineering and
+            academic leadership.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all">All</button>
+          <button type="button" class="filter-btn" data-skill-filter="programming">
+            Programming &amp; Web
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="ai-data">
+            AI &amp; Data Science
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="academic">
+            Research &amp; Teaching
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="card skill-card" data-skill-category="programming">
+            <h3 class="card-title">Programming &amp; Web Technologies</h3>
+            <p class="card-text">
+              Building clean, maintainable applications and instructional coding labs.
+            </p>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <div class="skill-bar-label"><span>Python &amp; Java</span><span>95%</span></div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>HTML5, CSS3 &amp; JavaScript</span><span>90%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label"><span>C / C++ &amp; SQL</span><span>88%</span></div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 88%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+
+          <article class="card skill-card" data-skill-category="ai-data">
+            <h3 class="card-title">Artificial Intelligence &amp; Reasoning</h3>
+            <p class="card-text">
+              Intelligent agents, heuristic search, logic inference, planning, and probabilistic
+              learning aligned with the AR22 AI curriculum.
+            </p>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>Search Strategies, CSPs &amp; Adversarial Search</span><span>94%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 94%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>Propositional, First-Order Logic &amp; Planning</span><span>91%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 91%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>Bayesian Networks &amp; Supervised Learning</span><span>90%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 90%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="tag-list">
+              <span class="tag">A* &amp; Alpha-Beta Pruning</span>
+              <span class="tag">Decision Trees</span>
+              <span class="tag">Dempster-Shafer</span>
+            </div>
+          </article>
+
+          <article class="card skill-card" data-skill-category="academic">
+            <h3 class="card-title">Research, Writing &amp; Pedagogy</h3>
+            <p class="card-text">
+              Curriculum design, outcome-based education, academic authoring, and mentorship.
+            </p>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>Curriculum &amp; Lab Design</span><span>96%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 96%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>LaTeX &amp; Technical Authoring</span><span>94%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 94%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-label">
+                  <span>Thesis &amp; Project Mentoring</span><span>95%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 95%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Outcome-Based Education</span>
+              <span class="tag">Peer Review</span>
+              <span class="tag">Grant Proposals</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Published Section -->
+    <section class="section section-alt" id="book-published" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Authored Works</span>
+          <h2 class="section-title">Book Published</h2>
+          <p class="section-desc">
+            Textbooks and academic monographs authored for undergraduate, postgraduate, and
+            research audiences.
+          </p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card book-card">
+            <div class="book-spine" aria-hidden="true">Book 01</div>
+            <div class="card-top-row">
+              <span class="pill">2025</span>
+              <span class="card-meta">ISBN: 978-0-12-345678-9</span>
+            </div>
+            <h3 class="card-title">Foundations of Machine Learning &amp; Python</h3>
+            <p class="card-subtitle">Academic Press Publications • 2nd Edition</p>
+            <p class="card-text">
+              A comprehensive textbook covering supervised learning, feature engineering, model
+              evaluation, and hands-on Python lab exercises for engineering students.
+            </p>
+            <div class="card-footer-row">
+              <span class="pill pill-soft">Co-Author</span>
+              <button type="button" class="text-link-btn" data-modal-title="Foundations of Machine Learning & Python"
+                data-modal-body="Published in 2025 (2nd Edition) by Academic Press Publications. Includes 12 chapters, 40+ solved case studies, and downloadable Jupyter Lab assignments tailored for undergraduate CSE curricula.">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <article class="card book-card">
+            <div class="book-spine" aria-hidden="true">Book 02</div>
+            <div class="card-top-row">
+              <span class="pill">2023</span>
+              <span class="card-meta">ISBN: 978-9-87-654321-0</span>
+            </div>
+            <h3 class="card-title">Modern Web Engineering with HTML, CSS &amp; JS</h3>
+            <p class="card-subtitle">TechVerse University Press • 1st Edition</p>
+            <p class="card-text">
+              Practical guide to semantic web markup, responsive CSS Grid/Flexbox layouts, DOM
+              scripting, accessibility, and clean frontend architecture.
+            </p>
+            <div class="card-footer-row">
+              <span class="pill pill-soft">Sole Author</span>
+              <button type="button" class="text-link-btn" data-modal-title="Modern Web Engineering with HTML, CSS & JS"
+                data-modal-body="Published in 2023 by TechVerse University Press. Designed as a semester-long studio handbook guiding students from foundational HTML5 semantics to interactive vanilla JavaScript applications.">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <article class="card book-card">
+            <div class="book-spine" aria-hidden="true">Book 03</div>
+            <div class="card-top-row">
+              <span class="pill">2021</span>
+              <span class="card-meta">ISBN: 978-1-23-456789-7</span>
+            </div>
+            <h3 class="card-title">Data Structures &amp; Problem Solving Patterns</h3>
+            <p class="card-subtitle">Eastern Scholar Publishers • 1st Edition</p>
+            <p class="card-text">
+              Algorithmic thinking, trees, graphs, dynamic programming, and complexity analysis with
+              illustrative step-by-step walkthroughs.
+            </p>
+            <div class="card-footer-row">
+              <span class="pill pill-soft">Co-Author</span>
+              <button type="button" class="text-link-btn" data-modal-title="Data Structures & Problem Solving Patterns"
+                data-modal-body="Published in 2021 by Eastern Scholar Publishers. Covers linear and non-linear data structures with C and Python reference implementations and 200+ practice problems.">
+                View Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Paper Section -->
+    <section class="section" id="research-paper" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Scholarly Contributions</span>
+          <h2 class="section-title">Research Paper</h2>
+          <p class="section-desc">
+            Peer-reviewed journal articles and international conference proceedings. Search by topic
+            or filter by publication type.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <label for="paperSearch" class="sr-only">Search research papers</label>
+            <input type="search" id="paperSearch" placeholder="Search papers by title, keyword, or year..."
+              autocomplete="off" />
+          </div>
+          <div class="filter-bar compact" role="tablist" aria-label="Filter research papers">
+            <button type="button" class="filter-btn active" data-paper-filter="all">All</button>
+            <button type="button" class="filter-btn" data-paper-filter="journal">Journal</button>
+            <button type="button" class="filter-btn" data-paper-filter="conference">
+              Conference
+            </button>
+          </div>
+        </div>
+
+        <div class="papers-list" id="papersList">
+          <article class="card paper-card" data-paper-type="journal">
+            <div class="card-top-row">
+              <span class="pill pill-accent">Journal</span>
+              <span class="card-meta">2025 • IEEE Access / Indexed</span>
+            </div>
+            <h3 class="card-title">
+              Adaptive Federated Learning for Privacy-Preserving Healthcare Diagnostics
+            </h3>
+            <p class="card-subtitle">
+              A. Sharma, R. Verma, K. Nair • Vol. 13, pp. 4120–4134
+            </p>
+            <p class="card-text paper-abstract" hidden>
+              Proposes an adaptive aggregation protocol for heterogeneous clinical datasets that
+              improves convergence stability by 14.2% while preserving strict client data privacy.
+            </p>
+            <div class="paper-actions">
+              <button type="button" class="btn btn-sm btn-secondary toggle-abstract-btn">
+                Show Abstract
+              </button>
+              <button type="button" class="btn btn-sm btn-ghost copy-citation-btn"
+                data-citation="Sharma, A., Verma, R., & Nair, K. (2025). Adaptive Federated Learning for Privacy-Preserving Healthcare Diagnostics. IEEE Access, 13, 4120-4134.">
+                Copy Citation
+              </button>
+            </div>
+          </article>
+
+          <article class="card paper-card" data-paper-type="conference">
+            <div class="card-top-row">
+              <span class="pill pill-soft">Conference</span>
+              <span class="card-meta">2024 • International Conference on Smart Systems</span>
+            </div>
+            <h3 class="card-title">
+              Lightweight Transformer Pruning for Edge IoT Intrusion Detection
+            </h3>
+            <p class="card-subtitle">
+              A. Sharma, S. Kulkarni • Proceedings of ICSS 2024, pp. 188–195
+            </p>
+            <p class="card-text paper-abstract" hidden>
+              Demonstrates structured attention-head pruning reducing inference latency by 48% on
+              resource-constrained edge gateways with minimal accuracy loss.
+            </p>
+            <div class="paper-actions">
+              <button type="button" class="btn btn-sm btn-secondary toggle-abstract-btn">
+                Show Abstract
+              </button>
+              <button type="button" class="btn btn-sm btn-ghost copy-citation-btn"
+                data-citation="Sharma, A., & Kulkarni, S. (2024). Lightweight Transformer Pruning for Edge IoT Intrusion Detection. In Proceedings of ICSS 2024 (pp. 188-195).">
+                Copy Citation
+              </button>
+            </div>
+          </article>
+
+          <article class="card paper-card" data-paper-type="journal">
+            <div class="card-top-row">
+              <span class="pill pill-accent">Journal</span>
+              <span class="card-meta">2023 • Journal of Intelligent Systems</span>
+            </div>
+            <h3 class="card-title">
+              Explainable Ensemble Classification for Early Academic Risk Prediction
+            </h3>
+            <p class="card-subtitle">
+              A. Sharma, M. Rao • Vol. 32, Issue 2, pp. 95–110
+            </p>
+            <p class="card-text paper-abstract" hidden>
+              Combines gradient-boosted decision trees with SHAP interpretability to help faculty
+              identify at-risk learners early in the semester.
+            </p>
+            <div class="paper-actions">
+              <button type="button" class="btn btn-sm btn-secondary toggle-abstract-btn">
+                Show Abstract
+              </button>
+              <button type="button" class="btn btn-sm btn-ghost copy-citation-btn"
+                data-citation="Sharma, A., & Rao, M. (2023). Explainable Ensemble Classification for Early Academic Risk Prediction. Journal of Intelligent Systems, 32(2), 95-110.">
+                Copy Citation
+              </button>
+            </div>
+          </article>
+
+          <article class="card paper-card" data-paper-type="conference">
+            <div class="card-top-row">
+              <span class="pill pill-soft">Conference</span>
+              <span class="card-meta">2022 • ACM Symposium on Applied Computing</span>
+            </div>
+            <h3 class="card-title">
+              Real-Time Anomaly Detection in Streaming Telemetry Using Hybrid Autoencoders
+            </h3>
+            <p class="card-subtitle">
+              A. Sharma, P. Deshmukh • Proceedings of SAC 2022, pp. 502–509
+            </p>
+            <p class="card-text paper-abstract" hidden>
+              Introduces a sliding-window convolutional autoencoder architecture capable of flagging
+              multivariate sensor drifts in under 15 milliseconds.
+            </p>
+            <div class="paper-actions">
+              <button type="button" class="btn btn-sm btn-secondary toggle-abstract-btn">
+                Show Abstract
+              </button>
+              <button type="button" class="btn btn-sm btn-ghost copy-citation-btn"
+                data-citation="Sharma, A., & Deshmukh, P. (2022). Real-Time Anomaly Detection in Streaming Telemetry Using Hybrid Autoencoders. Proceedings of ACM SAC 2022, 502-509.">
+                Copy Citation
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="papersEmptyState" hidden>
+          No research papers matched your search or filter. Try clearing your query.
+        </p>
+      </div>
+    </section>
+
+    <!-- Certificate Section -->
+    <section class="section section-alt" id="certificate" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Credentials &amp; Training</span>
+          <h2 class="section-title">Certificate</h2>
+          <p class="section-desc">
+            Professional certifications, Faculty Development Programs (FDPs), and specialized
+            workshops completed.
+          </p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">★</div>
+            <div class="card-top-row">
+              <span class="pill pill-accent">2025</span>
+              <span class="card-meta">FDP • 2 Weeks</span>
+            </div>
+            <h3 class="card-title">Generative AI &amp; Responsible Systems</h3>
+            <p class="card-subtitle">AICTE Training &amp; Learning (ATAL) Academy</p>
+            <p class="card-text">
+              Completed intensive hands-on Faculty Development Program on LLM evaluation, prompt
+              engineering, and ethical AI deployment.
+            </p>
+            <p class="cert-id">Credential ID: ATAL-2025-8841</p>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">✓</div>
+            <div class="card-top-row">
+              <span class="pill pill-accent">2024</span>
+              <span class="card-meta">Specialization</span>
+            </div>
+            <h3 class="card-title">Deep Learning Specialization</h3>
+            <p class="card-subtitle">DeepLearning.AI / Coursera</p>
+            <p class="card-text">
+              Mastery of neural network architectures, CNNs, sequence models, and hyperparameter
+              tuning strategies.
+            </p>
+            <p class="cert-id">Credential ID: DL-992041-CERT</p>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">☁</div>
+            <div class="card-top-row">
+              <span class="pill pill-accent">2023</span>
+              <span class="card-meta">Cloud Educator</span>
+            </div>
+            <h3 class="card-title">Cloud Architecture &amp; DevOps Foundations</h3>
+            <p class="card-subtitle">NPTEL / IIT Madras Certification</p>
+            <p class="card-text">
+              Elite + Gold certification covering distributed cloud services, containerization, and
+              automated CI/CD pipelines.
+            </p>
+            <p class="cert-id">Credential ID: NPTEL23CS-4410</p>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">⌘</div>
+            <div class="card-top-row">
+              <span class="pill pill-accent">2022</span>
+              <span class="card-meta">Pedagogy</span>
+            </div>
+            <h3 class="card-title">Outcome-Based Education &amp; NBA Accreditation</h3>
+            <p class="card-subtitle">National Institute of Technical Teachers Training</p>
+            <p class="card-text">
+              Course outcome mapping, Bloom's taxonomy assessment rubrics, and continuous
+              improvement methodologies.
+            </p>
+            <p class="cert-id">Credential ID: NITTTR-2022-319</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subject Taught Section -->
+    <section class="section" id="subject-taught" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic Instruction</span>
+          <h2 class="section-title">Subject Taught</h2>
+          <p class="section-desc">
+            Core theory and laboratory courses delivered across Undergraduate (UG) and Postgraduate
+            (PG) programs.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter subjects by level">
+          <button type="button" class="filter-btn active" data-subject-filter="all">
+            All Courses
+          </button>
+          <button type="button" class="filter-btn" data-subject-filter="UG">
+            Undergraduate (UG)
+          </button>
+          <button type="button" class="filter-btn" data-subject-filter="PG">
+            Postgraduate (PG)
+          </button>
+        </div>
+
+        <div class="cards-grid three-col" id="subjectsGrid">
+          <article class="card subject-card" data-subject-level="UG">
+            <div class="card-top-row">
+              <span class="pill pill-accent">UG • 20CS31003</span>
+              <span class="card-meta">AR22 • III Year I Sem • 3 Credits (L-T-P/D-C: 3-0-0-3)</span>
+            </div>
+            <h3 class="card-title">Artificial Intelligence</h3>
+            <p class="card-text">
+              Intelligent agents, uninformed/informed search (A*, Hill-climbing, Simulated
+              annealing), adversarial search, CSPs, propositional &amp; first-order logic, classical
+              &amp; multi-agent planning, Bayesian networks, and inductive learning.
+            </p>
+            <div class="card-footer-row">
+              <span class="pill pill-soft">Prerequisites: 20CS21001, 20CS12002</span>
+              <button type="button" class="text-link-btn"
+                data-modal-title="20CS31003 - Artificial Intelligence (AR22 Syllabus)"
+                data-modal-body="Geethanjali College of Engineering and Technology (UGC Autonomous) — B.Tech. CSE III Year, I Sem. (L-T-P/D-C: 3 - - 3)&#10;&#10;Prerequisites: 20CS21001 - Data Structures, 20CS12002 - Discrete Mathematics&#10;&#10;Course Outcomes (COs):&#10;• CO1: Apply search techniques to given problem instances.&#10;• CO2: Use adversarial search and propositional logic to solve constraint satisfaction problems.&#10;• CO3: Apply first order logic to infer and describe knowledge representation.&#10;• CO4: Apply suitable planning methods to AI problems.&#10;• CO5: Apply probabilistic and inductive reasoning techniques to make inferences in uncertain domains.&#10;&#10;Syllabus Units:&#10;• UNIT I — Problem Solving by Search-I &amp; II: Intelligent Agents, BFS, UCS, DFS, IDDFS, Bidirectional, Greedy Best-First, A*, Hill-climbing, Simulated Annealing, Local &amp; Online Search.&#10;• UNIT II — Adversarial Search, CSPs &amp; Propositional Logic: Games, Alpha-Beta Pruning, Backtracking &amp; Local Search for CSPs, Wumpus World, Resolution, Horn Clauses, Forward/Backward Chaining.&#10;• UNIT III — Logic &amp; Knowledge Representation: First-Order Logic, Unification &amp; Lifting, Ontological Engineering, Default Reasoning.&#10;• UNIT IV — Planning: Classical Planning, State-Space Search, Planning Graphs, Hierarchical, Nondeterministic &amp; Multi-Agent Planning.&#10;• UNIT V — Uncertain Knowledge &amp; Learning: Bayes' Rule, Bayesian Networks, Dempster-Shafer Theory, Supervised Learning, Decision Trees, Explanation-Based &amp; Inductive Logic Programming.&#10;&#10;Textbook:&#10;1. Artificial Intelligence: A Modern Approach, Stuart Russell &amp; Peter Norvig, 4th Edition, Pearson Education, 2020.&#10;&#10;Reference Books:&#10;1. Artificial Intelligence — E. Rich &amp; K. Knight (3rd Ed., TMH, 2009)&#10;2. Artificial Intelligence — Patrick Henry Winston (3rd Ed., Pearson Education, 2015)&#10;3. Artificial Intelligence — Shivani Goel (Pearson Education, 2013)&#10;4. Artificial Intelligence and Expert Systems — Patterson (Pearson Education, 2005)">
+                View Syllabus &amp; COs
+              </button>
+            </div>
+          </article>
+
+          <article class="card subject-card" data-subject-level="UG">
+            <div class="card-top-row">
+              <span class="pill pill-accent">UG • 20CS21001</span>
+              <span class="card-meta">AR22 Prerequisite • Theory + Lab</span>
+            </div>
+            <h3 class="card-title">Data Structures</h3>
+            <p class="card-text">
+              Asymptotic analysis, linked lists, stacks, queues, trees, graphs, hashing, and
+              algorithmic foundations required for AI search and problem solving.
+            </p>
+          </article>
+
+          <article class="card subject-card" data-subject-level="UG">
+            <div class="card-top-row">
+              <span class="pill pill-accent">UG • 20CS12002</span>
+              <span class="card-meta">AR22 Prerequisite • Theory</span>
+            </div>
+            <h3 class="card-title">Discrete Mathematics</h3>
+            <p class="card-text">
+              Propositional &amp; predicate logic, sets, relations, combinatorics, graph theory, and
+              probability foundations supporting AI reasoning.
+            </p>
+          </article>
+
+          <article class="card subject-card" data-subject-level="UG">
+            <div class="card-top-row">
+              <span class="pill pill-accent">UG • CS401</span>
+              <span class="card-meta">Theory + Lab</span>
+            </div>
+            <h3 class="card-title">Web Technologies</h3>
+            <p class="card-text">
+              HTML5, CSS3, Responsive Design, JavaScript DOM &amp; Events, Client-Side Validation,
+              and Web Accessibility.
+            </p>
+          </article>
+
+          <article class="card subject-card" data-subject-level="PG">
+            <div class="card-top-row">
+              <span class="pill pill-soft">PG • AI701</span>
+              <span class="card-meta">Seminar + Lab</span>
+            </div>
+            <h3 class="card-title">Advanced Machine Learning</h3>
+            <p class="card-text">
+              Statistical learning theory, kernel methods, ensemble learning, representation
+              learning, and model interpretability.
+            </p>
+          </article>
+
+          <article class="card subject-card" data-subject-level="PG">
+            <div class="card-top-row">
+              <span class="pill pill-soft">PG • CS704</span>
+              <span class="card-meta">Theory</span>
+            </div>
+            <h3 class="card-title">Research Methodology &amp; IPR</h3>
+            <p class="card-text">
+              Literature review strategies, experimental design, statistical validation, ethical
+              publishing, and patent drafting.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="section section-alt" id="contact-us" tabindex="-1">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Get in Touch</span>
+          <h2 class="section-title">Contact Us</h2>
+          <p class="section-desc">
+            Reach out for academic collaborations, research supervision, guest lectures, or student
+            office hours.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card">
+            <h3 class="card-title">Academic Contact Details</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Office</span>
+                <span>
+                  Department of Computer Science and Engineering, Geethanjali College of
+                  Engineering and Technology (UGC Autonomous), Cheeryal (V), Keesara (M), Medchal
+                  Dist., Telangana-501301
+                </span>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:cse.faculty@gcet.edu.in">cse.faculty@gcet.edu.in</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </li>
+              <li>
+                <span class="contact-label">Office Hours</span>
+                <span>Monday – Friday, 2:00 PM – 4:30 PM</span>
+              </li>
+            </ul>
+
+            <div class="social-links" aria-label="Academic Profiles">
+              <a href="#contact-us" class="social-chip">Google Scholar</a>
+              <a href="#contact-us" class="social-chip">ORCID</a>
+              <a href="#contact-us" class="social-chip">LinkedIn</a>
+              <a href="#contact-us" class="social-chip">GitHub</a>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contactForm" novalidate>
+            <h3 class="card-title">Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Full Name</label>
+                <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required />
+                <span class="field-error" id="senderNameError" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required />
+                <span class="field-error" id="senderEmailError" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="messageSubject"
+                placeholder="Research collaboration / Course query" required />
+              <span class="field-error" id="messageSubjectError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="messageBody" rows="4" placeholder="Write your message here..."
+                required></textarea>
+              <span class="field-error" id="messageBodyError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-avatar" aria-hidden="true">AS</span>
+          <span class="brand-text">
+            <span class="brand-name">Dr. A. Sharma</span>
+            <span class="brand-role">Faculty Profile &amp; Academic Portfolio</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Department of Computer Science and Engineering, Geethanjali College of Engineering and
+          Technology (UGC Autonomous), Cheeryal (V), Keesara (M), Medchal Dist., Telangana-501301.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#book-published">Book Published</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Academics</h3>
+        <ul class="footer-links">
+          <li><a href="#research-paper">Research Paper</a></li>
+          <li><a href="#certificate">Certificate</a></li>
+          <li><a href="#subject-taught">Subject Taught</a></li>
+          <li><a href="#contact-us">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Dr. A. Sharma. All rights reserved.</p>
+      <a href="#top" class="back-to-top" id="backToTopBtn">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Reusable Details Modal -->
+  <div class="modal-backdrop" id="detailsModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">Details</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+          &times;
+        </button>
+      </div>
+      <p class="modal-body" id="modalBody"></p>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-sm" id="modalOkBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
